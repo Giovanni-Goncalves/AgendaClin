@@ -1,0 +1,29 @@
+<header>
+    <div id="cabecalho">
+        <a href="/pmv-ads-2024-1-e1-proj-web-t13-agendaclin"><img alt="Logo da AgendaClim"
+                                        id="logoAgendaClim"
+                                        src="../../pmv-ads-2024-1-e1-proj-web-t13-agendaclin/assets/img/agendaClinLightgradiente.png"></a>
+        <hr>
+    </div>
+</header>
+<main>
+    <div id="tableMedico">
+    </div>
+    <form id="containerSelectConvenio">
+        <div id="containerConvenio">
+            <label for="convenioSelect">Convênio medico*</label> <br>
+            <select id="convenioSelect" required></select>
+        </div>
+        <div id="primeiraConsulta">
+            <p>É a sua primeira consulta?</p>
+            <div id="inputPrimeiraConsulta">
+                <input name="primeiraConsulta" type="radio" value="true">Sim
+                <input name="primeiraConsulta" type="radio" value="false">Não
+            </div>
+        </div>
+        <div id="containerButtonContinuar">
+            <button id="buttonContinuar" type="button">Continuar</button>
+        </div>
+    </form>
+</main>
+<script src="schedule-consult-step-1-controller.js" type="module"></script>

@@ -1,0 +1,57 @@
+<header>
+    <div id="cabecalho">
+        <a href="/pmv-ads-2024-1-e1-proj-web-t13-agendaclin"><img id="logoAgendaClim"
+                                        src="../../pmv-ads-2024-1-e1-proj-web-t13-agendaclin/assets/img/agendaClinLightgradiente.png"
+                                        alt="Logo da AgendaClim"></a>
+        <hr>
+    </div>
+</header>
+
+<main>
+    
+    <div id="tableMedico">
+    </div>
+    <form id="consultaForm">
+        <div id="marqueUmaConsulta">
+            <h3>Marque uma consulta</h3>
+        </div>
+        
+        <div id="informacoesPessoais">
+            <h4>Informações pessoais *</h4>
+            <input type="text" id="nome" placeholder="Nome *">
+            <input type="text" id="sobrenome" placeholder="Sobrenome *">
+            
+            <p>*Você pode alterar suas informações pessoais nas configurações da conta</p>
+            
+            <h4>Informações de contato *</h4>
+            
+<!--            <select id="ddiSelect">-->
+<!--                <option value="55" selected>+55</option>-->
+<!--                <option value="1">+1</option>-->
+<!--                <option value="7">+7</option>-->
+<!--                <option value="54">+54</option>-->
+<!--                <option value="56">+56</option>-->
+<!--            </select>-->
+            
+            <input type="text" id="numeroTelefone"
+                   placeholder="Número do telefone * Ex: (11)987654321">
+        </div>
+        
+        <div id="informacoesAdicionais">
+            <h4>Informações adicionais para o doutor(a): (Opcional)</h4>
+            <textarea id="inputAdicional"
+                      placeholder="Indique qualquer informação que você gostaria de compartilhar com o doutor(a) antes da consulta"></textarea>
+        </div>
+        
+        <div id="marcarConsulta">
+            <button type="submit" id="buttonContinuar">Marcar uma consulta</button>
+        </div>
+    </form>
+
+</main>
+
+<footer>
+</footer>
+
+<script type="module" src="schedule-consult-step-2-controller.js"></script>
+
